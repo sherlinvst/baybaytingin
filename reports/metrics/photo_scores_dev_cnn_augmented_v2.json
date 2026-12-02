@@ -1,0 +1,273 @@
+{
+  "model": "cnn_augmented_v2",
+  "photos": "dev",
+  "glyphs": 247,
+  "glyph_accuracy": 0.9676113360323887,
+  "glyph_accuracy_cnn_only": 0.9068825910931174,
+  "marks_fixed": 15,
+  "marks_broke": [],
+  "top3_accuracy": 0.9919028340080972,
+  "words": 89,
+  "word_accuracy": 0.9213483146067416,
+  "word_accuracy_cnn_only": 0.7640449438202247,
+  "segmentation_mismatches": [
+    {
+      "photo": "c29838e9-acf0-40ab-9ff7-d24276150e26.jpg",
+      "kind": "words grouped wrongly",
+      "expected": [
+        4,
+        5
+      ],
+      "found": [
+        3,
+        1,
+        5
+      ]
+    },
+    {
+      "photo": "056ce4c1-a8d1-48b3-926a-429391a7a2e1.jpg",
+      "kind": "2 extra glyph(s)",
+      "expected": [
+        4,
+        4
+      ],
+      "found": [
+        5,
+        5
+      ]
+    },
+    {
+      "photo": "19696b9b-4a72-4a90-9a7f-d4963dc9c680.jpg",
+      "kind": "words grouped wrongly",
+      "expected": [
+        2,
+        1,
+        3
+      ],
+      "found": [
+        2,
+        4
+      ]
+    },
+    {
+      "photo": "e92d84bd-da35-46f1-aebf-a9d66365f687.jpg",
+      "kind": "words grouped wrongly",
+      "expected": [
+        4,
+        1,
+        3
+      ],
+      "found": [
+        4,
+        4
+      ]
+    },
+    {
+      "photo": "801b8fc3-ab1b-4d2d-b5e2-fbc3e91c9b97.jpg",
+      "kind": "1 extra glyph(s)",
+      "expected": [
+        4,
+        4
+      ],
+      "found": [
+        5,
+        4
+      ]
+    },
+    {
+      "photo": "ec9de0ac-31a5-48d9-948b-88114b007480.jpg",
+      "kind": "3 extra glyph(s)",
+      "expected": [
+        3,
+        2,
+        3
+      ],
+      "found": [
+        3,
+        5,
+        3
+      ]
+    }
+  ],
+  "per_photo": [
+    {
+      "photo": "1b66bfd9-c39f-4406-86e5-1cf0405c6b1d.jpg",
+      "glyphs": 9,
+      "correct": 9
+    },
+    {
+      "photo": "7edf5287-1beb-4a59-862c-6ce1dbbb087d.jpg",
+      "glyphs": 13,
+      "correct": 13
+    },
+    {
+      "photo": "8d346a2d-b993-4d91-bb1b-fbc922bf45fd.jpg",
+      "glyphs": 7,
+      "correct": 7
+    },
+    {
+      "photo": "8d707eab-e01e-44bc-895f-24e03fd39560.jpg",
+      "glyphs": 10,
+      "correct": 10
+    },
+    {
+      "photo": "9de3d88c-b12f-4131-ad26-54d4ecc8c745.jpg",
+      "glyphs": 8,
+      "correct": 8
+    },
+    {
+      "photo": "41dc925a-63d9-4697-b16e-45aac124543d.jpg",
+      "glyphs": 12,
+      "correct": 10
+    },
+    {
+      "photo": "9646a0d3-ccfc-4bee-80f1-9a866cd42265.jpg",
+      "glyphs": 7,
+      "correct": 6
+    },
+    {
+      "photo": "047133fc-b056-4e0f-b6cd-9eeffd3ceeb9.jpg",
+      "glyphs": 8,
+      "correct": 7
+    },
+    {
+      "photo": "c1f4d35a-5a1f-4e08-be5d-a4465e826741.jpg",
+      "glyphs": 12,
+      "correct": 12
+    },
+    {
+      "photo": "c7a6792e-57c3-4f87-baf3-be8c6cbbd6d2.jpg",
+      "glyphs": 7,
+      "correct": 7
+    },
+    {
+      "photo": "d7e93d20-4b0f-4bb5-987c-2c870f716538.jpg",
+      "glyphs": 12,
+      "correct": 12
+    },
+    {
+      "photo": "e5ff5e1c-0271-4d9b-b148-d926b996dd0e.jpg",
+      "glyphs": 11,
+      "correct": 11
+    },
+    {
+      "photo": "3c90c9e4-5b38-421c-a6e6-b1971a53151a.jpg",
+      "glyphs": 9,
+      "correct": 9
+    },
+    {
+      "photo": "3e793163-1dba-473d-8d1d-acf0cf1c9959.jpg",
+      "glyphs": 5,
+      "correct": 3
+    },
+    {
+      "photo": "3eb748cb-8af6-44d2-95dd-1c0295fb738a.jpg",
+      "glyphs": 11,
+      "correct": 11
+    },
+    {
+      "photo": "4f1efd77-5708-4f01-bf75-ec064416d11c.jpg",
+      "glyphs": 6,
+      "correct": 5
+    },
+    {
+      "photo": "5a1e5813-cf85-4425-a74e-724c6c936ae3.jpg",
+      "glyphs": 8,
+      "correct": 8
+    },
+    {
+      "photo": "c25af815-b13b-4961-ae01-3188729a8c01.jpg",
+      "glyphs": 17,
+      "correct": 17
+    },
+    {
+      "photo": "31476d27-4dc1-43d6-ad90-6e54c06af531.jpg",
+      "glyphs": 12,
+      "correct": 12
+    },
+    {
+      "photo": "9950ef6f-6d42-4540-bc97-970a20f6d519.jpg",
+      "glyphs": 11,
+      "correct": 11
+    },
+    {
+      "photo": "b7408ee9-a816-4d06-b01a-db98a03b2669.jpg",
+      "glyphs": 12,
+      "correct": 11
+    },
+    {
+      "photo": "b66e6b4f-f70f-43a8-b5a0-a4ba2082222b.jpg",
+      "glyphs": 10,
+      "correct": 10
+    },
+    {
+      "photo": "80091e7d-d2f6-475c-ad87-068a589ed91f.jpg",
+      "glyphs": 8,
+      "correct": 8
+    },
+    {
+      "photo": "daad4992-0803-4876-b117-e4d49a61f5a3.jpg",
+      "glyphs": 8,
+      "correct": 8
+    },
+    {
+      "photo": "426ab1fa-3a79-4115-af8a-877acc2fcea7.jpg",
+      "glyphs": 6,
+      "correct": 6
+    },
+    {
+      "photo": "06056ab6-50c7-47c3-9ad9-fff3f284200d.jpg",
+      "glyphs": 8,
+      "correct": 8
+    }
+  ],
+  "end_to_end": {
+    "photos": 32,
+    "glyphs": {
+      "ok": 279,
+      "sub": 15,
+      "del": 0,
+      "ins": 6
+    },
+    "glyphs_cnn": {
+      "ok": 263,
+      "sub": 31,
+      "del": 0,
+      "ins": 6
+    },
+    "glyph_accuracy_cnn_only": 0.8741496598639455,
+    "glyph_accuracy": 0.9285714285714286
+  },
+  "mistakes": [
+    {
+      "true": "ng",
+      "pred": "t",
+      "count": 3
+    },
+    {
+      "true": "we_wi",
+      "pred": "he_hi",
+      "count": 1
+    },
+    {
+      "true": "y",
+      "pred": "t",
+      "count": 1
+    },
+    {
+      "true": "l",
+      "pred": "la",
+      "count": 1
+    },
+    {
+      "true": "so_su",
+      "pred": "yo_yu",
+      "count": 1
+    },
+    {
+      "true": "ye_yi",
+      "pred": "pe_pi",
+      "count": 1
+    }
+  ]
+}

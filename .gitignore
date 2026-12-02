@@ -1,0 +1,26 @@
+# Data (large; never commit images)
+data/raw/
+data/splits/
+data/processed/
+data/clean/
+data/clean_nd/
+data/real_photos/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Secrets
+web/node_modules/
+web/dist/
+.env
+.env.local
